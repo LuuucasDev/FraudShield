@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FraudShield.Api/FraudShield.Api.csproj" />
+    <Project Path="src/FraudShield.Application/FraudShield.Application.csproj" />
+    <Project Path="src/FraudShield.Domain/FraudShield.Domain.csproj" />
+    <Project Path="src/FraudShield.Infrastructure/FraudShield.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FraudShield.IntegrationTests/FraudShield.IntegrationTests.csproj" />
+    <Project Path="tests/FraudShield.UnitTests/FraudShield.UnitTests.csproj" />
+  </Folder>
+</Solution>
