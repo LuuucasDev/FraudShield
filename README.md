@@ -143,5 +143,5 @@ MIT — see [LICENSE](LICENSE).
 ---
 
 <div align="center">
-Built by <a href="https://github.com/LuuucasDev">Lucas Alves</a> · Back-end engineer (C#/.NET, Python) with production experience in PIX, card and boleto payments
+Built by <a href="https://github.com/LuuucasDev">Lucas Alves</a> · Back-end engineer (C#/.NET, Python)
 </div>
